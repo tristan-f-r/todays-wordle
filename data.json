@@ -1,23 +1,23 @@
 {
   "yesterday": {
-    "id": 1469,
-    "solution": "afire",
-    "print_date": "2026-12-15",
-    "days_since_launch": 2005,
-    "editor": "Tracy Bennett"
-  },
-  "today": {
     "id": 4817,
     "solution": "layup",
     "print_date": "2026-12-16",
     "days_since_launch": 2006,
     "editor": "Tracy Bennett"
   },
-  "tomorrow": {
+  "today": {
     "id": 5163,
     "solution": "vroom",
     "print_date": "2026-12-17",
     "days_since_launch": 2007,
+    "editor": "Tracy Bennett"
+  },
+  "tomorrow": {
+    "id": 973,
+    "solution": "tread",
+    "print_date": "2026-12-18",
+    "days_since_launch": 2008,
     "editor": "Tracy Bennett"
   }
 }
