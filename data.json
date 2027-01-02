@@ -1,23 +1,23 @@
 {
   "yesterday": {
-    "id": 1539,
-    "solution": "shiny",
-    "print_date": "2026-12-31",
-    "days_since_launch": 2021,
-    "editor": "Tracy Bennett"
-  },
-  "today": {
     "id": 1385,
     "solution": "lyric",
     "print_date": "2027-01-01",
     "days_since_launch": 2022,
     "editor": "Tracy Bennett"
   },
-  "tomorrow": {
+  "today": {
     "id": 2360,
     "solution": "corps",
     "print_date": "2027-01-02",
     "days_since_launch": 2023,
+    "editor": "Tracy Bennett"
+  },
+  "tomorrow": {
+    "id": 1027,
+    "solution": "bushy",
+    "print_date": "2027-01-03",
+    "days_since_launch": 2024,
     "editor": "Tracy Bennett"
   }
 }
